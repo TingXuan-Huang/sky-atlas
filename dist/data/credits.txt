@@ -1,0 +1,44 @@
+SKY ATLAS  ·  TINGXUAN HUANG
+
+The atlas is an independent homepage concept. Its sample entries draw on the public portfolio, research descriptions, travel map and notes at https://tingxuan-huang.github.io/. The existing pages remain the originals. Gold threads on Earth connect the featured places. They do not represent flights.
+
+SKY DATA
+
+Hipparcos and XHIP (Anderson & Francis, 2012), magnitudes, color indices and constellation figures from Olaf Frohn’s d3-celestial. The chart uses stars.6.json plus three line endpoints from stars.8.json. The 5,047 positions are J2000 equatorial coordinates.
+https://github.com/ofrohn/d3-celestial/tree/master/data
+https://cdsarc.cds.unistra.fr/viz-bin/cat/V/137D
+License for the compiled chart data and constellation figures in catalog-license.txt.
+
+Star names from the IAU Working Group on Star Names
+https://exopla.net/star-names/modern-iau-star-names/
+
+Constellation identification using Nancy Roman’s 1987 boundary table (VI/42, B1875)
+https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/42
+
+Mean sidereal time and local coordinates
+https://aa.usno.navy.mil/faq/GAST
+https://aa.usno.navy.mil/faq/alt_az
+
+The disk shows the geometric horizon without daylight, weather, extinction, atmospheric refraction, terrain or planets. The equatorial frame is precessed to the observing date. Proper motions, nutation and aberration are omitted. The Milky Way artwork follows the galactic plane, with illustrative clouds and intensity. All outer star dust and landscapes are decorative.
+
+SELECTED READING
+
+https://earthsky.org/brightest-stars/rastaban-and-eltanin-belong-to-constellation-draco/
+https://earthsky.org/constellations/aquila-the-eagle-altair-summer-triangle/
+https://earthsky.org/favorite-star-patterns/great-square-of-pegasus-wings-in-sept-equinox/
+https://earthsky.org/brightest-stars/mirfak-perseus-brightest-star/
+https://science.nasa.gov/universe/glossary-3/a-g/
+https://apnews.com/article/af53f01f7a524d026792c54e1ad612e0
+
+EARTH AND ART
+
+Blue Marble, July 2004, land topography and ocean bathymetry, NASA Earth Observatory.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/
+
+Black Marble 2016. NASA Earth Observatory, Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA GSFC.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+Coastlines from Natural Earth, 1:110m, public domain.
+https://www.naturalearthdata.com/
+Cloud mask from the three.js examples, MIT license in ../assets/clouds-license.txt.
+Landscapes and Milky Way dust are AI-generated paintings created for the atlas. They are not images of actual observing conditions.
+Type set in Cormorant Garamond, DM Sans and Noto Serif CJK. SIL Open Font Licenses in ../assets/.

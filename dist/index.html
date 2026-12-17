@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tingxuan Huang · Sky Atlas</title>
+<meta name="theme-color" content="#030810"><meta name="description" content="Tingxuan Huang’s personal atlas. Explore research, writing and travel through the night sky.">
+<link rel="icon" href="assets/compass.svg"><link rel="stylesheet" href="style.css">
+<link rel="preload" href="assets/cormorant.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/dm-sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/world.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/stardust.webp" as="image">
+</head>
+<body data-page="world">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="email" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-3.4C5.7 19.6 5 17.3 5 17.3c-.6-1.5-1.5-1.9-1.5-1.9M15.3 22v-3.7c0-1-.3-1.8-.9-2.2 3.2-.35 6.6-1.5 6.6-7.1 0-1.55-.55-2.85-1.5-3.85.14-.38.66-1.96-.14-4.03 0 0-1.23-.39-4.15 1.52A14.6 14.6 0 0 0 9 2.64C6 .73 4.8 1.12 4.8 1.12c-.8 2.07-.3 3.65-.15 4.03C3.7 6.15 3.15 7.45 3.15 9c0 5.6 3.4 6.8 6.6 7.15-.56.5-.82 1.26-.75 2.45"/></symbol>
+<symbol id="rss" viewBox="0 0 24 24"><circle cx="5" cy="19" r="1.2" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M11 2C10.4 10 9 11.4 2 12c7 .6 8.4 2 9 10 .6-8 2-9.4 9-10-7-.6-8.4-2-9-10Z"/><path d="M19 1v6m-3-3h6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.1-8 12-8 12S4 15.1 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="globeIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5q8 3 16 0M4 17.5q8-3 16 0"/></symbol>
+<symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M8 7q-5 5 0 10m8 0q5-5 0-10M5 4q-8 8 0 16m14 0q8-8 0-16"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3.7 9a8.5 8.5 0 1 1 .6 7M3 3.5v6h6"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.8"/><path d="M12 1v6M12 17v6M1 12h6M17 12h6"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+<symbol id="drag" viewBox="0 0 24 24"><path d="M8 13V4a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7c0 4.4-2 8-7.5 8-3 0-4.6-1.4-6.5-4l-3.4-5c-1.2-2 .8-3.5 2.4-2l3 3Z" transform="translate(0 .8)"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M12 5H5q-2 0-2 2v12q0 2 2 2h12q2 0 2-2v-7M17 4l3 3M9 15l1-4 9-9 3 3-9 9Z"/></symbol>
+</svg>
+<div id="cosmos" aria-hidden="true"><div class="nebula"></div><canvas id="space"></canvas></div>
+<header><a class="brand" href="#world" aria-label="Sky Atlas home"><img src="assets/compass.svg" alt="">Sky Atlas</a>
+<nav class="links" aria-label="Sections">
+<a href="https://tingxuan-huang.github.io/about.html">About</a>
+<a href="https://tingxuan-huang.github.io/research.html">Research</a>
+<a href="https://tingxuan-huang.github.io/writing.html">Writing</a>
+<a href="https://tingxuan-huang.github.io/travel.html">Travel</a></nav>
+<nav class="contacts" aria-label="Contact">
+<a href="mailto:thuang27@cs.washington.edu" aria-label="Email" title="Email Tingxuan"><svg><use href="#email"/></svg></a>
+<a href="https://github.com/TingXuan-Huang" aria-label="GitHub" title="GitHub"><svg><use href="#github"/></svg></a>
+<a href="https://tingxuan-huang.github.io/feed.xml" aria-label="RSS" title="RSS feed"><svg><use href="#rss"/></svg></a></nav>
+</header>
+<main id="world">
+<section class="intro">
+<h1>Tingxuan <br>Huang <span lang="zh-Hans">黄廷轩</span></h1>
+<p>I’m a machine learning researcher in Seattle. I write about science, intelligence, and the places I’ve been.</p>
+<div class="enter"><button id="enter"><svg><use href="#spark"/></svg>Explore Seattle’s sky</button><button class="places-open" aria-label="Choose a different place" title="Choose a place"><svg><use href="#down"/></svg></button></div>
+</section>
+<div id="orb">
+<div class="atmosphere"></div>
+<canvas id="earth" tabindex="0" role="application" aria-label="Globe. Drag or use the arrow keys to rotate. Select a labeled place or press Enter for the center of the globe."></canvas>
+<div id="pins"></div>
+</div>
+<footer class="world-tools">
+<button class="coordinates places-open" title="View all places"><svg><use href="#focus"/></svg><span id="coordinates"></span></button>
+<div class="hint"><svg><use href="#drag"/></svg>Drag to rotate<i></i>Select a place</div>
+<div class="end"><div class="zoom"><button id="minusZoom" title="Zoom out" aria-label="Zoom out"><svg><use href="#minus"/></svg></button><button id="plusZoom" title="Zoom in" aria-label="Zoom in"><svg><use href="#plus"/></svg></button></div><button class="round" id="restore" title="Reset globe" aria-label="Reset globe"><svg><use href="#reset"/></svg></button></div>
+</footer></main>
+<main id="sky" hidden>
+<div id="horizon"></div>
+<div class="sky-location"><a class="fine" href="#world"><svg><use href="#globeIcon"/></svg>Globe</a>
+<button class="places-open"><span id="location"></span><svg><use href="#down"/></svg></button>
+<div id="moment"></div></div>
+<div id="life"><div id="sections"></div>
+<button class="fine" aria-label="New post" id="compose"><svg><use href="#pen"/></svg>New post</button></div>
+<div id="chart"><canvas id="disk" role="application" tabindex="0" aria-label="Star map. Arrow keys change the date and latitude. Press Enter to explore stars by name."></canvas><div id="labelLayer"></div><div id="tip" hidden></div></div>
+<footer class="sky-tools">
+<div class="mode"><button id="signature"><svg><use href="#spark"/></svg>Signature<span> sky</span></button><button id="now"><svg><use href="#live"/></svg>Live<span> sky</span></button></div>
+<button id="guide" class="hint"><svg><use href="#drag"/></svg>Drag to explore<i></i><span class="guide-detail">Pick a star</span><span class="question">?</span></button>
+<div class="end"><button id="season" class="pill"><span>Summer</span><svg><use href="#down"/></svg></button><button class="round" id="startSky" title="Reset to the signature sky" aria-label="Reset to signature sky"><svg><use href="#reset"/></svg></button></div></footer>
+<aside id="story" aria-label="Star preview" hidden>
+<button class="x" aria-label="Close preview"><svg><use href="#close"/></svg></button>
+<div id="starHead"><div class="eyebrow" id="constellation"></div><h2 id="starName"></h2><small id="measure"></small></div>
+<p id="tale"></p><div id="myNote" hidden></div>
+<div class="division"></div>
+<div id="piece"><div class="eyebrow" id="category"></div><h3 id="entryTitle"></h3><p id="summary"></p><a class="primary" id="read">Read entry</a></div>
+<div id="nearby"></div>
+</aside>
+</main>
+<main id="reader" hidden><article>
+<div class="reader-nav"><button id="return" class="pill"><svg><use href="#spark"/></svg>Back to sky</button><div id="editActions" hidden><button id="edit">Edit</button><button id="export">Export</button></div></div>
+<div class="eyebrow" id="byline"></div><h1 id="postTitle"></h1>
+<p id="abstract"></p><figure><img id="postImage" alt=""><figcaption></figcaption></figure>
+<div id="copy"></div><div id="original"></div><div id="articleEnd"><img src="assets/compass.svg" alt="">Tingxuan Huang</div>
+</article></main>
+<dialog id="picker" class="glass"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button><h2></h2><div id="options"></div></dialog>
+<dialog id="editor" class="glass"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button>
+<h2>New post</h2><p class="sub">Saved in this browser. Export a copy from the article to keep it elsewhere.</p>
+<form id="form">
+<label>Title<input name="heading" required maxlength="110" placeholder="Give your post a title"></label>
+<label>Section<select name="section"></select></label>
+<label>Post<textarea name="text" required rows="7" placeholder="Write a note, a story, or a research update…"></textarea></label>
+<label>Cover image <small>optional</small><input name="photo" type="file" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+<label id="removePhoto" hidden><input name="remove" type="checkbox"> Remove current image</label>
+<p id="error" role="alert"></p>
+<div class="actions"><button type="button" id="delete" hidden>Delete</button><button class="primary" type="submit">Save to sky</button></div></form>
+</dialog>
+<noscript>Enable JavaScript to rotate the globe and explore the star atlas. The links above take you to my main site.</noscript>
+<script type="module" src="js/app.js"></script>
+</body></html>
